@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.liveshopino.tradutorcartas",
+        "sha256_cert_fingerprints": ["5E:C0:11:36:DA:C4:4A:D5:1A:4C:86:19:44:F6:B4:CC:B1:AD:9D:35:BE:EE:CE:F5:CB:6B:7B:51:D5:D5:F8:DF"]
+      }
+    }]
